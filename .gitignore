@@ -1,0 +1,3 @@
+# Local hand-in outputs (regenerable with MAKEFUN_OUTPUT_DIR=out node main.ts).
+out/
+out2/
